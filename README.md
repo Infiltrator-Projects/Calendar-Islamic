@@ -4,6 +4,7 @@ This projecting lunar calendar chooses the first UTC midnight following a calcul
 
 The InfiltratorOS calendar resource `islamic` implements the rules in the [Islamic Computational Calendar manual](docs/GUIDE.pdf). The PDF includes the historical convention, calculations, numerical limits, worked examples, vocabulary, public interface, reconstruction procedure, tests and sources.
 
+- [History, cultural use, regional variants and annotated sources](docs/HISTORY.md) · also in the [manual](docs/GUIDE.pdf#page=15) from page 15
 - [Source history](SOURCE.md)
 
 ## Build and verify
