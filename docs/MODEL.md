@@ -1,6 +1,6 @@
 # Islamic Computational Calendar · model
 
-[Complete reference](reference/README.md) · [Rebuild and test](reference/REBUILD.md) · [Coverage register](reference/COVERAGE.md)
+[Reference manual, reconstruction and verification (PDF)](GUIDE.pdf)
 
 This projecting lunar calendar chooses the first UTC midnight following a calculated conjunction. The crescent can remain invisible after conjunction. An authority can therefore assign a different date. A lunar month here depends on a solar and lunar orbit approximation, separate from the alternating civil calendar.
 

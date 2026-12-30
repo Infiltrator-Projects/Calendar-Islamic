@@ -1,6 +1,6 @@
 {
   "title": "Islamic Computational Calendar",
-  "intro": "This computational Islamic calendar represents Hijri lunar dates through ICU's astronomy-based algorithm rather than local crescent announcements.",
+  "intro": "This projecting lunar calendar chooses the first UTC midnight following a calculated conjunction. The crescent can remain invisible after conjunction. An authority can therefore assign a different date. A lunar month here depends on a solar and lunar orbit approximation, separate from the alternating civil calendar.",
   "structure": "Twelve named lunar months generally have 29 or 30 days. Month boundaries are calculated rather than following a fixed alternating table.",
   "sections": [
     {
@@ -64,10 +64,10 @@
       "special": false
     }
   ],
-  "model": "The supported date range and astronomical calculation follow the ICU implementation. This is separate from the arithmetic Islamic Civil and tabular variants and the bounded Umm al-Qura table.",
+  "model": "Use the conjunction chapter and select the midnight after each rising zero in lunar elongation. Lunation k=0 opens Shawwal 1420. Let r=17037+k. Return year 1+floor(r/12), month 1+(r mod 12), day J−start(k)+1. For inverse conversion set k=12(Y−1)+M−1−17037. Adjacent starts give the legal length. Advance k by periods or by twelve times the year displacement.",
   "example": "Ramadan is month nine; a local authority can announce its beginning on a different date from the calculated boundary.",
   "history": "Islamic date reckoning is rooted in the Hijri era. Communities use different calculation and crescent-observation methods for religious and civil events.",
-  "limits": "Not a guarantee of historical or local crescent visibility, an official religious determination or a conversion beyond ICU's supported domain.",
+  "limits": "The extended solver is a mathematical projection. An ephemeris with more terms can cross midnight on the other side. Keep the time standard and model version with any historical analysis.",
   "sources": [
     "https://github.com/Infiltrator-Projects/Calendar-Islamic",
     "Model evidence: https://github.com/Infiltrator-Projects/Calendar-Islamic/blob/main/docs/MODEL.md"
