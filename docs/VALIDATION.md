@@ -1,3 +1,5 @@
+> Historical notes for the previous implementation at `c1dab98dce30`. See the [current build and test](../README.md#build-and-test).
+
 # Islamic Computational Calendar — copy validation
 
 ## Completed checks

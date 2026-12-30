@@ -1,3 +1,5 @@
+> Historical notes for the previous implementation at `c1dab98dce30`. See the [current packaging](../README.md#packaging).
+
 # Islamic Computational Calendar packaging
 
 Version: `VERSION`. Package: `infiltrator-calendar-islamic`.
