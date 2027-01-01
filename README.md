@@ -23,3 +23,7 @@ The portable resource is `build/Islamic Computational Calendar.so`. Use `make de
 ## Model boundary
 
 The extended solver is a mathematical projection. An ephemeris with more terms can cross midnight on the other side. Keep the time standard and model version with any historical analysis.
+
+## Installed files
+
+The portable and native packages install `/System/Libraries/Calendars/Islamic Computational.so` and `/System/Resources/Manuals/Calendars/Islamic Computational.pdf`. The package identifier remains `calendar-islamic`.
